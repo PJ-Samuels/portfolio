@@ -4,10 +4,10 @@ import { personalDetails } from "../Details";
 
 function Home() {
   const { name, tagline, img } = personalDetails;
-  const h11 = useRef();
-  const h12 = useRef();
-  const h13 = useRef();
-  const myimageref = useRef();
+  const h11 = useRef<HTMLHeadingElement>(null);
+  const h12 = useRef<HTMLHeadingElement>(null);
+  const h13 = useRef<HTMLHeadingElement>(null);
+  const myimageref = useRef<HTMLImageElement>(null);
   useEffect(() => {
     // const tl = gsap.timeline();
     // tl.from(
@@ -84,7 +84,8 @@ function Home() {
           className="w-2/3 h-2/3 rounded-full object-cover"
           src={img}
           alt="PJ Samuels"
-          fetchpriority="high"
+          // React 18 types don't know fetchpriority yet, so pass it as a plain attribute
+          {...{ fetchpriority: "high" }}
           decoding="async"
           style={{ aspectRatio: '1 / 1' }}
         />

@@ -1,4 +1,5 @@
 // Enter all your detials in this file
+import type { ProjectDetail, WorkDetail } from "./types";
 // Logo images
 import logogradient from "./assets/logo.svg";
 import logo from "./assets/logo2.svg";
@@ -60,11 +61,11 @@ import videogame from "./assets/projects/videogame.png";
 import vitalfix from "./assets/projects/vital.png";
 import pixelman from "./assets/projects/pixelman.png";
 import alpha from "./assets/projects/alpha-vantage.jpeg";
-import projectImage2 from "./assets/projects/project2.jpg";
 import projectImage3 from "./assets/projects/project3.jpg";
-import projectImage4 from "./assets/projects/project4.jpg";
 import projectImage5 from "./assets/projects/tinkercad1.png";
-import projectImage6 from "./assets/projects/project6.jpg";
+import fitnessFinder from "./assets/projects/fitness-finder.svg";
+import photoshare from "./assets/projects/photoshare.svg";
+import vitalfixCover from "./assets/projects/vitalfix-cover.jpg";
 
 // Logos
 export const logos = {
@@ -91,7 +92,7 @@ export const socialMediaUrl = {
   instagram: "https://www.instagram.com/",
 };
 
-export const workDetails = [
+export const workDetails: WorkDetail[] = [
   {
     Position: "Full-Stack Software Engineer",
     Company: `Freddie Mac`,
@@ -152,7 +153,7 @@ export const workDetails = [
 
 ];
 
-export const eduDetails = [
+export const eduDetails: WorkDetail[] = [
   {
     Position: "Bachelor in Computer Science",
     Company: `Boston Univeristy`,
@@ -213,7 +214,7 @@ export const techStackDetails = {
 };
 
 // Enter your Project Details here
-export const featuredProjectDetails = [
+export const featuredProjectDetails: ProjectDetail[] = [
   {
     title: "GameVault",
     image: videogame,
@@ -248,7 +249,7 @@ export const featuredProjectDetails = [
   },
 
 ]
-export const projectDetails = [
+export const projectDetails: ProjectDetail[] = [
   {
     title: "Pixel Man 1",
     image: pixelman,
@@ -261,7 +262,7 @@ export const projectDetails = [
   },
   {
     title: "Fitness Finder",
-    image: projectImage2,
+    image: fitnessFinder,
     description: `
     A web application that helps users find fitness centers near them. Users can search for fitness centers based on their location, preferences, and fitness goals. 
     The app provides detailed information about each fitness center, including facilities, classes, trainers, and user reviews.
@@ -279,10 +280,10 @@ export const projectDetails = [
     githubLink: "https://github.com/PJ-Samuels/Arduino-Boards",
   },
 ];
-export const archives = [
+export const archives: ProjectDetail[] = [
   {
     title: "PhotoShare",
-    image: projectImage6,
+    image: photoshare,
     description: `Social media platform project, using MySQL, Flask, and HTML. Built for users to upload photos to albums 
     while allowing commenting, liking, and viewing of other users photos with various ways to filter viewing of photos.`,
     techstack: "HTML, Python, Flask, MySQL",
@@ -291,7 +292,7 @@ export const archives = [
   },
   {
     title: "VitalFix: Vitamin App",
-    image: projectImage4,
+    image: vitalfixCover,
     description: `Mobile application built for viewing vitamins available given a set of user input of symptoms
      or issues to help with health issues and shows popular vitamins and news in the medical field.`,
     techstack: "Android Studio, Java, Google Firebase, SQLite",

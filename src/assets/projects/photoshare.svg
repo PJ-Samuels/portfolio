@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1035"/>
+      <stop offset="1" stop-color="#2d1b4e"/>
+    </linearGradient>
+    <linearGradient id="p1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset="1" stop-color="#ff0844"/></linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a1c4fd"/><stop offset="1" stop-color="#4364f7"/></linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fddb92"/><stop offset="1" stop-color="#f6a04d"/></linearGradient>
+    <linearGradient id="p4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#84fab0"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient>
+    <linearGradient id="p5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0c3fc"/><stop offset="1" stop-color="#8e44ad"/></linearGradient>
+    <linearGradient id="p6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffecd2"/><stop offset="1" stop-color="#fc6076"/></linearGradient>
+    <clipPath id="c1"><rect width="300" height="230" rx="16"/></clipPath>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <g transform="translate(80 70)">
+    <rect x="0" y="6" width="60" height="48" rx="12" fill="none" stroke="#ff6b9d" stroke-width="5"/>
+    <circle cx="30" cy="30" r="12" fill="none" stroke="#ff6b9d" stroke-width="5"/>
+    <rect x="12" y="0" width="16" height="8" rx="3" fill="#ff6b9d"/>
+    <text x="82" y="47" font-size="44" font-weight="700" fill="#ffffff">PhotoShare</text>
+  </g>
+  <g transform="translate(760 72)" font-size="22">
+    <rect width="150" height="56" rx="28" fill="#ff6b9d"/>
+    <text x="34" y="36" fill="#ffffff" font-weight="700">+ Upload</text>
+    <rect x="168" width="192" height="56" rx="28" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="196" y="36" fill="#d1c4e9">Album: Summer ▾</text>
+  </g>
+
+  <!-- Photo grid -->
+  <g id="grid">
+    <!-- Each photo: gradient sky + simple scene -->
+    <g transform="translate(80 170)">
+      <g clip-path="url(#c1)">
+        <rect width="300" height="230" fill="url(#p1)"/>
+        <circle cx="220" cy="70" r="34" fill="#fff3e0" fill-opacity="0.9"/>
+        <path d="M0 230 L90 120 L160 190 L220 140 L300 230 Z" fill="#3b0d2c" fill-opacity="0.75"/>
+      </g>
+    </g>
+    <g transform="translate(410 170)">
+      <g clip-path="url(#c1)">
+        <rect width="300" height="230" fill="url(#p2)"/>
+        <path d="M0 170 Q75 140 150 170 T300 170 V230 H0 Z" fill="#1e3a8a" fill-opacity="0.8"/>
+        <path d="M0 195 Q75 170 150 195 T300 195 V230 H0 Z" fill="#172554"/>
+        <path d="M120 120 l30 -40 l30 40 Z" fill="#ffffff" fill-opacity="0.85"/>
+      </g>
+    </g>
+    <g transform="translate(740 170)">
+      <g clip-path="url(#c1)">
+        <rect width="300" height="230" fill="url(#p3)"/>
+        <rect x="40" y="110" width="40" height="120" fill="#7c2d12" fill-opacity="0.7"/>
+        <rect x="95" y="80" width="50" height="150" fill="#7c2d12" fill-opacity="0.8"/>
+        <rect x="160" y="130" width="45" height="100" fill="#7c2d12" fill-opacity="0.7"/>
+        <rect x="215" y="95" width="45" height="135" fill="#7c2d12" fill-opacity="0.85"/>
+      </g>
+    </g>
+    <g transform="translate(80 430)">
+      <g clip-path="url(#c1)">
+        <rect width="300" height="230" fill="url(#p4)"/>
+        <circle cx="90" cy="150" r="60" fill="#14532d" fill-opacity="0.75"/>
+        <circle cx="190" cy="140" r="75" fill="#14532d" fill-opacity="0.85"/>
+        <rect x="0" y="200" width="300" height="30" fill="#052e16"/>
+      </g>
+    </g>
+    <g transform="translate(410 430)">
+      <g clip-path="url(#c1)">
+        <rect width="300" height="230" fill="url(#p5)"/>
+        <circle cx="70" cy="60" r="3" fill="#fff"/><circle cx="140" cy="40" r="2" fill="#fff"/><circle cx="230" cy="70" r="3" fill="#fff"/><circle cx="260" cy="30" r="2" fill="#fff"/>
+        <circle cx="200" cy="90" r="30" fill="#fdf4ff"/>
+        <path d="M0 230 L110 130 L190 200 L300 120 V230 Z" fill="#3b0764" fill-opacity="0.85"/>
+      </g>
+    </g>
+    <g transform="translate(740 430)">
+      <g clip-path="url(#c1)">
+        <rect width="300" height="230" fill="url(#p6)"/>
+        <circle cx="150" cy="125" r="55" fill="#ffffff" fill-opacity="0.35"/>
+        <path d="M150 105 c -16 -26 -56 -10 -40 20 c 8 14 40 36 40 36 s 32 -22 40 -36 c 16 -30 -24 -46 -40 -20 Z" fill="#ffffff"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Like / comment overlays -->
+  <g font-size="20" font-weight="700" fill="#ffffff">
+    <g transform="translate(96 352)">
+      <rect width="168" height="36" rx="18" fill="#000000" fill-opacity="0.45"/>
+      <path d="M22 13 c -5 -8 -18 -3 -13 6 c 3 4 13 11 13 11 s 10 -7 13 -11 c 5 -9 -8 -14 -13 -6 Z" fill="#ff6b9d" transform="translate(0 -2)"/>
+      <text x="44" y="25">128</text>
+      <rect x="96" y="11" width="22" height="16" rx="4" fill="none" stroke="#fff" stroke-width="3"/>
+      <text x="126" y="25">24</text>
+    </g>
+    <g transform="translate(756 612)">
+      <rect width="168" height="36" rx="18" fill="#000000" fill-opacity="0.45"/>
+      <path d="M22 13 c -5 -8 -18 -3 -13 6 c 3 4 13 11 13 11 s 10 -7 13 -11 c 5 -9 -8 -14 -13 -6 Z" fill="#ff6b9d" transform="translate(0 -2)"/>
+      <text x="44" y="25">312</text>
+      <rect x="96" y="11" width="22" height="16" rx="4" fill="none" stroke="#fff" stroke-width="3"/>
+      <text x="126" y="25">57</text>
+    </g>
+  </g>
+
+  <!-- Side panel: comments -->
+  <g transform="translate(1065 170)">
+    <rect width="55" height="490" rx="16" fill="#ffffff" fill-opacity="0.06"/>
+    <circle cx="27" cy="45" r="16" fill="#ff6b9d"/>
+    <circle cx="27" cy="105" r="16" fill="#a78bfa"/>
+    <circle cx="27" cy="165" r="16" fill="#60a5fa"/>
+    <circle cx="27" cy="225" r="16" fill="#fbbf24"/>
+    <circle cx="27" cy="285" r="16" fill="#34d399"/>
+  </g>
+
+  <!-- Filter chips -->
+  <g transform="translate(80 700)" font-size="20">
+    <rect width="110" height="44" rx="22" fill="#ff6b9d"/>
+    <text x="26" y="29" fill="#fff" font-weight="700">Recent</text>
+    <rect x="126" width="130" height="44" rx="22" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="150" y="29" fill="#d1c4e9">Most liked</text>
+    <rect x="272" width="110" height="44" rx="22" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="298" y="29" fill="#d1c4e9">Friends</text>
+    <rect x="398" width="96" height="44" rx="22" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="422" y="29" fill="#d1c4e9">#tags</text>
+  </g>
+</svg>

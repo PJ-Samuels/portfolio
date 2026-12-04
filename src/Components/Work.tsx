@@ -1,6 +1,13 @@
-import React from "react";
+interface WorkProps {
+  position: string;
+  company: string;
+  location: string;
+  type: string;
+  duration: string;
+  description: string[];
+}
 
-function Work({ position, company, location, type, duration, description }) {
+function Work({ position, company, location, type, duration, description }: WorkProps) {
   return (
     <article className="pt-8 border-b-2 border-dark-content pb-5 border-light-content border-opacity-20">
       <div className="flex justify-between items-center">
