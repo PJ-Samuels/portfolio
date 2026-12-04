@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import Header from "./Components/Header";
 import Footer from "./Components/Footer";
 import Home from "./Pages/Home";
@@ -16,6 +16,8 @@ function App() {
         <Route path="/portfolio/contact" element={<Contact />} />
         <Route path="/portfolio/projects" element={<Projects />} />
         <Route path="/portfolio/technologies" element={<Technologies />} />
+        {/* Any other address goes back to the portfolio home page */}
+        <Route path="*" element={<Navigate to="/portfolio/" replace />} />
       </Routes>
       {/* <Footer /> */}
     </Router>

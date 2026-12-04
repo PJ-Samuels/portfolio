@@ -227,12 +227,12 @@ export const featuredProjectDetails = [
       "Clerk sign-in with Firebase security rules",
       "Reporting, blocking, and content filtering",
     ],
-    // TODO: replace the "#" placeholders once the site and store listings are live
+    // TODO: replace the "#" placeholders once the store listings are live
     links: [
-      { label: "Website", href: "#" },
-      { label: "App Store", href: "#" },
-      { label: "Google Play", href: "#" },
-      { label: "Email", href: "mailto:gamevaultapp.info@gmail.com" },
+      { label: "Website", href: "https://gamevaultapp.net", icon: "web" },
+      { label: "App Store", href: "#", icon: "apple" },
+      { label: "Google Play", href: "#", icon: "googleplay" },
+      { label: "Email", href: "mailto:gamevaultapp.info@gmail.com", icon: "email" },
     ],
   },
   {
