@@ -57,7 +57,7 @@ import selenium from "./assets/techstack/selenium.svg"
 
 // Porject Images
 import projectImage1 from "./assets/projects/drake.png";
-import videogame from "./assets/projects/videogame.png";
+import gamevaultCover from "./assets/projects/gamevault-cover.jpg";
 import vitalfix from "./assets/projects/vital.png";
 import pixelman from "./assets/projects/pixelman.png";
 import alpha from "./assets/projects/alpha-vantage.jpeg";
@@ -217,7 +217,7 @@ export const techStackDetails = {
 export const featuredProjectDetails: ProjectDetail[] = [
   {
     title: "GameVault",
-    image: videogame,
+    image: gamevaultCover,
     description: `A social iOS and Android app for rating and reviewing the video games you play. 
     Build your game shelf, follow friends, and see what they're playing. Currently in TestFlight beta.`,
     techstack: "React Native, Expo, TypeScript, AWS Lambda, API Gateway, Aurora DSQL, S3, Google Firebase, Clerk Authentication, IGDB API",
