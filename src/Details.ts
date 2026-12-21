@@ -219,7 +219,7 @@ export const featuredProjectDetails: ProjectDetail[] = [
     title: "GameVault",
     image: gamevaultCover,
     description: `A social iOS and Android app for rating and reviewing the video games you play. 
-    Build your game shelf, follow friends, and see what they're playing. Currently in TestFlight beta.`,
+    Build your game shelf, follow friends, and see what they're playing. Available now on the App Store and Google Play.`,
     techstack: "React Native, Expo, TypeScript, AWS Lambda, API Gateway, Aurora DSQL, S3, Google Firebase, Clerk Authentication, IGDB API",
     previewLink: "https://google.com",
     githubLink: "https://github.com/PJ-Samuels/GameVault",
@@ -228,11 +228,10 @@ export const featuredProjectDetails: ProjectDetail[] = [
       "Clerk sign-in with Firebase security rules",
       "Reporting, blocking, and content filtering",
     ],
-    // TODO: replace the "#" placeholders once the store listings are live
     links: [
       { label: "Website", href: "https://gamevaultapp.net", icon: "web" },
-      { label: "App Store", href: "#", icon: "apple" },
-      { label: "Google Play", href: "#", icon: "googleplay" },
+      { label: "App Store", href: "https://apps.apple.com/app/gamevault-rank-your-games/id6831722624", icon: "apple" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.gamevaultapp.gamevaultapp", icon: "googleplay" },
       { label: "Email", href: "mailto:gamevaultapp.info@gmail.com", icon: "email" },
     ],
   },
